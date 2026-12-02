@@ -225,6 +225,11 @@ Thus, we have created a program for Policy Iteration and by repeatedly performin
 ## Inference
 ```text
 
+1. Policy Iteration was used to find the optimal policy for the given Markov Decision Process.
+
+2. The algorithm repeatedly performed policy evaluation and policy improvement until the policy became stable.
+
+3. Thus, the experiment demonstrated that Policy Iteration helps an agent choose optimal actions to maximize the expected reward.
 
 ```
 ---
